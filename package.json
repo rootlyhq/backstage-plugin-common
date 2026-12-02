@@ -64,7 +64,7 @@
     "follow-redirects": "^1.16.2",
     "glob": "^14.0.2",
     "handlebars": "^4.7.10",
-    "http-proxy-middleware": "^2.0.10",
+    "http-proxy-middleware": "^2.0.12",
     "ip-address": "^10.7.4",
     "js-yaml": "^4.3.2",
     "launch-editor": "^2.14.2",
